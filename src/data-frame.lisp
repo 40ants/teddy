@@ -21,8 +21,7 @@
                 #:infer-type
                 #:vector-to-list)
   (:import-from #:hu.dwim.def
-                #:global-variable)
-  (:export #:make-data-frame))
+                #:global-variable))
 (in-package teddy/data-frame)
 
 

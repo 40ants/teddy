@@ -1,4 +1,4 @@
-(uiop:define-package teddy/data-frame
+(uiop:define-package teddy/print
   (:use #:cl)
   (:import-from #:ascii-table)
   (:import-from #:hu.dwim.def
@@ -10,10 +10,13 @@
   (:import-from #:rutils
                 #:fn
                 #:fmt)
+  (:import-from #:teddy/data-frame
+                #:data-frame
+                #:get-column-names
+                #:make-iterator)
   (:import-from #:teddy/utils
-                #:vector-to-list)
-  (:export #:make-data-frame))
-(in-package #:teddy/data-frame)
+                #:vector-to-list))
+(in-package #:teddy/print)
 
 
 (eval-when (:compile-toplevel :load-toplevel :execute)
